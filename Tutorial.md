@@ -1,4 +1,4 @@
-If you are just looking for a reference table, check [this page][symbol reference].
+If you are just looking for a simple reference table, check [this page][quick reference].
 
 - [Internal model](#internal-model)
   - [The tape](#the-tape)
@@ -58,7 +58,7 @@ In the tape above, we have five cells with values `1`, `0`, `3`, `10` and `0` an
 
 # How brainetry works
 
-A brainetry program is interpreted one operation at a time, where each line of the source code maps to a specific operator, as per the [symbol reference table][symbol reference].
+A brainetry program is interpreted one operation at a time, where each line of the source code maps to a specific operator, as per the [quick reference table][quick reference].
 
 The number of words in a single line and the end-of-line modifiers (special line endings) are what encode the operator to be used.
 
@@ -248,6 +248,6 @@ cd brainetry
 ./brainetry.py btry/hello_world.btry
 ```
 
-[symbol reference]: https://github.com/RojerGS/Brainetry/wiki/Symbol%20reference
+[quick reference]: https://github.com/RojerGS/Brainetry/wiki/Quick%20reference
 [ASCII range]: http://www.asciitable.com/
 [unicode codepoint]: https://en.wikipedia.org/wiki/List_of_Unicode_characters
