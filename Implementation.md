@@ -70,6 +70,5 @@ def E(c, de=0):
     ]
     i = input(" inp >> ") if "," in l else ""
     i, p, m, o = I(l, i, r=0, de=de)
-    print(o)
     return i, p, m, o
 ```
