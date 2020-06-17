@@ -129,7 +129,7 @@ If afterwards we run `-->-`, then cells `1` and `2` will be decremented below `0
 |2|255|255|0
 | | |^|
 
-Mathematically speaking, we say the cells store their values $\mod 256$.
+Mathematically speaking, we say the cells store their values modulo 256.
 
 
 ## Basic I/O `,.`
