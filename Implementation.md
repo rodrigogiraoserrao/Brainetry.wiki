@@ -1,10 +1,10 @@
-The implementation for the brainetry programming language is written in Python and can be found in the `brainetry.py` file of this repository.
+The implementation for the brainetry programming language is written in Python and can be found in the `interpreter.py` file of this repository.
 However, if you are a normal person the code style you will be met with will probably look weird to you.
 Notice that this is a proof of concept for a thing that is totally unrelated to the brainetry programming language.
 
 In this page of the wiki I will try to maintain an equivalent Python implementation of the brainetry interpreter that looks a bit more like the Python code style that the majority of the Python community advocates.
 
-Notice that the implementation in this page is updated _after_ the main file is updated, which means I do not develop the interpreter by modifying this version and then restyling it into the very terse and compact program in the `brainetry.py` file.
+Notice that the implementation in this page is updated _after_ the main file is updated, which means I do not develop the interpreter by modifying this version and then restyling it into the very terse and compact program in the `interpreter.py` file.
 
 ```py
 # Brainetry operator symbols.
