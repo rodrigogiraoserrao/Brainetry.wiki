@@ -1,6 +1,6 @@
 This wiki page holds the changelog for brainetry's releases, from most recent to least recent.
 
-## Brainetry 0.2.0
+## [Brainetry 0.2.0]
 
  - Allow to modify the maximum cell size with the CLI flag `-w`
  - Bug fixes
