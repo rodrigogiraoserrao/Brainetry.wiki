@@ -14,6 +14,7 @@ If you are just looking for a simple reference table, check [this page][quick re
 - [Other operators](#other-operators)
   - [Moving to the edges of the tape with `«»`](#moving-to-the-edges-of-the-tape-with-)
   - [More control flow with `()`](#more-control-flow-with-)
+  - [Skipping non-zero areas with `≤≥`](#skipping-non-zero-areas-with-)
 - [Example programs](#example-programs)
 
 # Internal model
@@ -237,6 +238,49 @@ and `»` would put you at
 ## More control flow with `()`
 
 `()` works very much like `[]` does, but `()` only executes the code within the parenthesis at most one time, effectively working like an `if`-statement in traditional programming languages.
+
+If we take the tape
+
+
+|0|1|2|3|4
+|-|-|-|-|-
+|0|2|255|105|100
+| | | | |^
+
+and then run the code `(<)` then the program state would become
+
+|0|1|2|3|4
+|-|-|-|-|-
+|0|2|255|105|100
+| | | |^| 
+
+
+## Skipping non-zero areas with `≤≥`
+
+`≤` and `≥` are aliases for `[<]` and `[>]`, respectively, so their behaviours should be clear by now.
+Taking the previous tape
+
+|0|1|2|3|4
+|-|-|-|-|-
+|0|2|255|105|100
+| | | |^| 
+
+and running `≤` will give
+
+|0|1|2|3|4
+|-|-|-|-|-
+|0|2|255|105|100
+|^| | | | 
+
+If then you run `≥`, nothing happens, as we are already in a `0` cell.
+However, if we run `+≥` then we get
+
+|0|1|2|3|4|5
+|-|-|-|-|-|-
+|1|2|255|105|100|0
+| | | | | |^
+
+where we used the `+` to make the first cell non-zero.
 
 # Example programs
 
