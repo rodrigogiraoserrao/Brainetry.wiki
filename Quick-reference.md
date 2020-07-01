@@ -11,7 +11,7 @@
 | `-` |  05 | 5 |   -   | decrements current cell by `1` (wraps at max cell size) |
 | `∓` |  15 | 5 | `2lc` | decrements current cell by `1` if cell is already not `0`**¹** |
 | `,` |  06 | 6 |   -   | reads one character from input |
-| `;` |  16 | 6 | `2lc` | reads the whole input line, same as `,[>,]` |
+| `;` |  16 | 6 | `2lc` | reads the whole input, same as `,[>,]` |
 | `.` |  07 | 7 |   -   | writes one character to output |
 | `:` |  17 | 7 | `2lc` | writes a sequence of non-zero cells to output, same as `[.>]` |
 | `[` |  08 | 8 |   -   | enters `[]` if current cell is not zero (akin to a `while` loop) |
