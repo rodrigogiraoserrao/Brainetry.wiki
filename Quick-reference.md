@@ -7,7 +7,7 @@
 | `<` |  03 | 3 |   -   | moves pointer one cell to the left (extends tape if needed) |
 | `≤` |  13 | 3 | `2lc` | skip non-zero block to the left (extends tape if needed), same as `[<]` |
 | `+` |  04 | 4 |   -   | increments current cell by `1` (wraps at max cell size) |
-| `±` |  14 | 4 | `2lc` | incremets current cell by `1` only if it doesn't make it wrap to `0` |
+| `±` |  14 | 4 | `2lc` | increments current cell by `1` only if it doesn't make it wrap to `0` |
 | `-` |  05 | 5 |   -   | decrements current cell by `1` (wraps at max cell size) |
 | `∓` |  15 | 5 | `2lc` | decrements current cell by `1` if cell is already not `0`**¹** |
 | `,` |  06 | 6 |   -   | reads one character from input |
